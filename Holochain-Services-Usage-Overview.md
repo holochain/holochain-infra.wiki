@@ -1,2 +1,0 @@
-FQDN | Configuration | Known Users
---- | --- | ---
