@@ -5,26 +5,26 @@
 
 ## Overview
 
-URI | Configuration | Users
---- | --- | ---
-https://turn-0.infra.holochain.org | [nixosConfigurations.turn-0][]      | ?
-https://bootstrap-0.infra.holochain.org | [nixosConfigurations.turn-0][] | &bull; [holochain/launcher's holochainManager][] <br>&bull; [moss's wdocker const] <br>&bull; [holo-nixpkgs' networks] <br>&bull; [holoom][]
-https://signal-0.infra.holochain.org | [nixosConfigurations.turn-0][]    | &bull; [moss's cli][]
-https://turn-1.infra.holochain.org | [nixosConfigurations.turn-1][]      | ?
-https://bootstrap-1.infra.holochain.org | [nixosConfigurations.turn-1][] | &bull; [moss's wdocker const] <br>&bull; [holo-nixpkgs' networks]
-https://signal-1.infra.holochain.org | [nixosConfigurations.turn-1][]    | &bull; [moss's cli][]
-https://turn-2.infra.holochain.org | [nixosConfigurations.turn-2][]      | ?
-https://bootstrap-2.infra.holochain.org | [nixosConfigurations.turn-2][] | &bull; [moss's wdocker const] <br>&bull; [holo-nixpkgs' networks] <br>&bull; [whos-in][]
-https://signal-2.infra.holochain.org | [nixosConfigurations.turn-2][]    | &bull; [moss's cli][] <br>&bull; [whos-in][]
-https://turn-3.infra.holochain.org | [nixosConfigurations.turn-3][]      | ?
-https://bootstrap-3.infra.holochain.org | [nixosConfigurations.turn-3][] | ?
-https://signal-3.infra.holochain.org | [nixosConfigurations.turn-3][]    | ?
-wss://sbd-0.main.infra.holo.host | [nixosConfigurations.sbd-0.main.infra.holo.host][] | &bull; [holochain/launcher's holochainManager][] <br>&bull; [moss's wdocker const][] <br>&bull; [moss's cli][] <br>&bull; [holo-nixpkgs' networks][] <br>&bull; [tryorama's trycp][] <br>&bull; [holochain's conductor] <br>&bull; [holoom][] <br>&bull; [holochain-scalability-tests][]
-stun:stun-0.main.infra.holo.host:443 | [nixosConfigurations.stun-0][] | &bull; [holochain/launcher's holochainManager][] <br>&bull; [kitsune_p2p's actor.rs][] <br>&bull; [moss's wdocker const][] <br>&bull; [holochain's conductor][] <br>&bull; [holo-nixpkgs' networks][] <br>&bull; [holoom][]
-stun:stun-1.main.infra.holo.host:443 | [nixosConfigurations.stun-0][], currently not more than a duplicate DNS entry to stun-0 | see above
-wss://sbd.holo.host | ? | &bull; [moss's cli][] <br>&bull; [moss's wdocker const][]
-wss://signal.holo.host | ? | &bull; [moss's cli][]
-https://devnet-bootstrap.holo.host | ? | &bull; [tryorama's trycp][]
+URI                                     | Configuration                                                                           | Users
+----------------------------------------|-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+https://turn-0.infra.holochain.org      | [nixosConfigurations.turn-0][]                                                          | ?
+https://bootstrap-0.infra.holochain.org | [nixosConfigurations.turn-0][]                                                          | &bull; [holochain/launcher's holochainManager][] <br>&bull; [moss's wdocker const] <br>&bull; [holo-nixpkgs' networks] <br>&bull; [holoom][]
+https://signal-0.infra.holochain.org    | [nixosConfigurations.turn-0][]                                                          | &bull; [moss's cli][]
+https://turn-1.infra.holochain.org      | [nixosConfigurations.turn-1][]                                                          | ?
+https://bootstrap-1.infra.holochain.org | [nixosConfigurations.turn-1][]                                                          | &bull; [moss's wdocker const] <br>&bull; [holo-nixpkgs' networks]
+https://signal-1.infra.holochain.org    | [nixosConfigurations.turn-1][]                                                          | &bull; [moss's cli][]
+https://turn-2.infra.holochain.org      | [nixosConfigurations.turn-2][]                                                          | ?
+https://bootstrap-2.infra.holochain.org | [nixosConfigurations.turn-2][]                                                          | &bull; [moss's wdocker const] <br>&bull; [holo-nixpkgs' networks] <br>&bull; [whos-in][]
+https://signal-2.infra.holochain.org    | [nixosConfigurations.turn-2][]                                                          | &bull; [moss's cli][] <br>&bull; [whos-in][]
+https://turn-3.infra.holochain.org      | [nixosConfigurations.turn-3][]                                                          | ?
+https://bootstrap-3.infra.holochain.org | [nixosConfigurations.turn-3][]                                                          | ?
+https://signal-3.infra.holochain.org    | [nixosConfigurations.turn-3][]                                                          | ?
+wss://sbd-0.main.infra.holo.host        | [nixosConfigurations.sbd-0.main.infra.holo.host][]                                      | &bull; [holochain/launcher's holochainManager][] <br>&bull; [moss's wdocker const][] <br>&bull; [moss's cli][] <br>&bull; [holo-nixpkgs' networks][] <br>&bull; [tryorama's trycp][] <br>&bull; [holochain's conductor] <br>&bull; [holoom][] <br>&bull; [holochain-scalability-tests][]
+stun:stun-0.main.infra.holo.host:443    | [nixosConfigurations.stun-0][]                                                          | &bull; [holochain/launcher's holochainManager][] <br>&bull; [kitsune_p2p's actor.rs][] <br>&bull; [moss's wdocker const][] <br>&bull; [holochain's conductor][] <br>&bull; [holo-nixpkgs' networks][] <br>&bull; [holoom][]
+stun:stun-1.main.infra.holo.host:443    | [nixosConfigurations.stun-0][], currently not more than a duplicate DNS entry to stun-0 | see above
+wss://sbd.holo.host                     | ?                                                                                       | &bull; [moss's cli][] <br>&bull; [moss's wdocker const][]
+wss://signal.holo.host                  | ?                                                                                       | &bull; [moss's cli][]
+https://devnet-bootstrap.holo.host      | ?                                                                                       | &bull; [tryorama's trycp][]
 
 ---
 
