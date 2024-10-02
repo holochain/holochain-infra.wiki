@@ -35,7 +35,7 @@ stun:stun-1.main.infra.holo.host:443 - currently not more than a duplicate DNS e
 
 ## sources
 
-### results from https://github.com/search?q=%22infra.holo.host%22+AND+NOT+%28repo%3Aholochain%2Fholochain-infra+OR+repo%3AHolo-Host%2Fhc-multiplexer%29&type=code
+### [github search for infra.holo.host](https://github.com/search?q=%22infra.holo.host%22+AND+NOT+%28repo%3Aholochain%2Fholochain-infra+OR+repo%3AHolo-Host%2Fhc-multiplexer%29&type=code)
 
 #### holochain
 
@@ -149,7 +149,8 @@ const DEFAULT_WEBRTC_CONFIG: &str = r#"{
 }"#;
 ```
 
-### results from https://github.com/search?q=%22infra.holochain.org%22+AND+NOT+%28repo%3Aholochain%2Fholochain-infra+OR+repo%3AHolo-Host%2Fhc-multiplexer%29&type=code
+
+### [github search for infra.holochain.org](https://github.com/search?q=%22infra.holochain.org%22+AND+NOT+%28repo%3Aholochain%2Fholochain-infra+OR+repo%3AHolo-Host%2Fhc-multiplexer%29&type=code)
 
 #### moss
 
