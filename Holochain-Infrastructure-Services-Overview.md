@@ -23,7 +23,7 @@ wss://sbd-0.main.infra.holo.host | [nixosConfigurations.sbd-0.main.infra.holo.ho
 stun:stun-0.main.infra.holo.host:443 | [nixosConfigurations.stun-0][] | &bull; [holochain/launcher's holochainManager][] <br>&bull; [kitsune_p2p's actor.rs][] <br>&bull; [moss's wdocker const][] <br>&bull; [holochain's conductor][] <br>&bull; [holo-nixpkgs' networks][] <br>&bull; [holoom][]
 stun:stun-1.main.infra.holo.host:443 | [nixosConfigurations.stun-0][], currently not more than a duplicate DNS entry to stun-0 | see above
 wss://sbd.holo.host | ? | &bull; [moss's cli][] <br>&bull; [moss's wdocker const][]
-wss://signal.holo.host | &bull; [moss's cli][]
+wss://signal.holo.host | ? | &bull; [moss's cli][]
 https://devnet-bootstrap.holo.host | ? | &bull; [tryorama's trycp][]
 
 ---
